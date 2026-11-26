@@ -1,0 +1,2 @@
+/* Shared coding selector styles are in CodingPracticePage.css; keep modular import clean */
+@import '../CodingPractice/CodingPracticePage.css';

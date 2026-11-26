@@ -1,0 +1,129 @@
+.revision-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.revision-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.revision-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.revision-sub {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.revision-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.revision-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rev-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.rev-tab.active {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.rev-subject-select {
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  font-size: 0.88rem;
+}
+
+.rev-empty {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.rev-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rev-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.rev-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rev-q-text {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.rev-ans {
+  font-size: 0.88rem;
+  color: var(--success);
+  margin-bottom: 4px;
+}
+
+.rev-exp {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.rev-note-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.rev-note-wrap label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.rev-note-wrap textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface-alt);
+  font-size: 0.86rem;
+  resize: vertical;
+}

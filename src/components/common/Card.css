@@ -1,0 +1,32 @@
+.ui-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ui-card--pad-sm {
+  padding: 14px;
+}
+
+.ui-card--pad-md {
+  padding: 20px;
+}
+
+.ui-card--pad-lg {
+  padding: 28px;
+}
+
+.ui-card--pad-none {
+  padding: 0;
+}
+
+.ui-card--clickable {
+  cursor: pointer;
+}
+
+.ui-card--clickable:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}

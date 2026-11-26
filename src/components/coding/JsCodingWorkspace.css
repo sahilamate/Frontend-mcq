@@ -1,0 +1,201 @@
+.js-workspace {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.js-prob-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.js-prob-badges {
+  display: flex;
+  gap: 8px;
+}
+
+.js-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.js-prob-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.js-prob-desc {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.js-section {
+  margin-bottom: 16px;
+}
+
+.js-section h4 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.js-example-box {
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.js-ex-note {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.js-constraints {
+  padding-left: 18px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.js-help-btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.js-hint-box,
+.js-solution-box {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-color);
+  font-size: 0.88rem;
+}
+
+.js-sol-exp {
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.js-editor-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.js-editor-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.js-editor-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.js-editor-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.js-results-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.js-placeholder {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.js-error-box {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--danger-soft);
+  color: var(--danger);
+  font-size: 0.86rem;
+  font-family: var(--font-mono);
+}
+
+.js-test-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.js-test-item {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  font-size: 0.84rem;
+}
+
+.js-test-item.pass {
+  background-color: var(--success-soft);
+  border-color: var(--success);
+}
+
+.js-test-item.fail {
+  background-color: var(--danger-soft);
+  border-color: var(--danger);
+}
+
+.js-test-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.js-test-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.8rem;
+}
+
+.js-console-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background-color: var(--bg-code);
+  color: #e2e8f0;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+}
+
+.js-console-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #94a3b8;
+}
+
+@media (max-width: 960px) {
+  .js-workspace {
+    grid-template-columns: 1fr;
+  }
+}
